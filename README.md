@@ -144,3 +144,9 @@ The `master` branch is the default and base branch for the project. It is used f
 
 Teedy is released under the terms of the GPL license. See `COPYING` for more
 information or see <http://opensource.org/licenses/GPL-2.0>.
+
+## 学生信息
+
+- 学号：242210709130
+- 姓名：杨天乐
+- 课程：软件工程
